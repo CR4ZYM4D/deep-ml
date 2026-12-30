@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:31:24.801Z",
+  "generated_at": "2026-12-30T13:36:58.455Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -148,6 +148,17 @@
       "path": "math/0002-multivariate-calculus",
       "first_solved_at": "2026-12-30T13:31:23.970Z",
       "last_pushed_at": "2026-12-30T13:31:23.970Z"
+    },
+    "math:35": {
+      "kind": "math",
+      "id": "35",
+      "title": "Matrix Calculus Identities",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/35",
+      "path": "math/0035-matrix-calculus-identities",
+      "first_solved_at": "2026-12-30T13:36:57.510Z",
+      "last_pushed_at": "2026-12-30T13:36:57.510Z"
     }
   }
 }
